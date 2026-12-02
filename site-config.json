@@ -9,7 +9,7 @@
     "button": "Get the Kindle edition, $7.16",
     "buttonLink": "https://www.amazon.ca/dp/B0HM5NNB43"
   },
-  "editionsIntro": "Read it on Kindle today. The paperback and audiobook are on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
+  "editionsIntro": "Read it on Kindle today. The audiobook is rolling out to stores and libraries now, the paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
   "editions": [
     {
       "id": "kindle",
@@ -38,14 +38,15 @@
     {
       "id": "audiobook",
       "title": "Audiobook",
-      "status": "Coming soon",
+      "status": "Rolling out now",
       "available": false,
-      "desc": "The full book, narrated in just one hour, making it possible to learn about almost-relationships during a car ride, your daily walk or exercise routine, or a mundane chore at home.",
+      "desc": "The full book in about an hour, for a car ride, a walk or a quiet evening. Arriving now on Kobo, Barnes & Noble, Everand, Audiobooks.com and Chirp, and in libraries through Libby and hoopla. Spotify coming soon.",
       "price": "$6.99",
-      "priceNote": "USD on Spotify",
+      "priceNote": "USD",
       "button": "Listen on Spotify",
       "link": "",
-      "gift": true
+      "gift": true,
+      "statusOn": true
     },
     {
       "id": "readalong",
