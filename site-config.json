@@ -9,7 +9,7 @@
     "button": "Get the Kindle edition, $7.16",
     "buttonLink": "https://www.amazon.ca/dp/B0HM5NNB43"
   },
-  "editionsIntro": "Read it on Kindle today. The audiobook is rolling out to stores and libraries now, the paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
+  "editionsIntro": "Read it on Kindle or listen to the audiobook today. The paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
   "editions": [
     {
       "id": "kindle",
@@ -38,15 +38,21 @@
     {
       "id": "audiobook",
       "title": "Audiobook",
-      "status": "Rolling out now",
-      "available": false,
-      "desc": "The full book in about an hour, for a car ride, a walk or a quiet evening. Arriving now on Kobo, Barnes & Noble, Everand, Audiobooks.com and Chirp, and in libraries through Libby and hoopla. Spotify coming soon.",
-      "price": "$6.99",
-      "priceNote": "USD",
+      "status": "Available now",
+      "available": true,
+      "desc": "The full book in about an hour, for a car ride, a walk or a quiet evening. Also rolling out to Barnes & Noble, Everand and more, and to libraries through Libby and hoopla.",
+      "price": "$7.99",
+      "priceNote": "CAD on Spotify",
       "button": "Listen on Spotify",
-      "link": "",
+      "link": "https://open.spotify.com/show/6W2Us4LztmTm8kdF1w07pQ",
       "gift": true,
-      "statusOn": true
+      "statusOn": true,
+      "more": [
+        {
+          "label": "Kobo",
+          "link": "https://www.kobo.com/ca/en/audiobook/imagining-us"
+        }
+      ]
     },
     {
       "id": "readalong",
