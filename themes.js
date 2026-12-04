@@ -243,7 +243,7 @@
         var act = live ? '<a class="act ' + (e.ghost ? 'ghost' : 'buy') + '" href="' + esc(link) + '">' + esc(e.button) + '</a>'
                        : '<span class="act wait">Available soon</span>';
         return '<div class="fmt"><div><h3>' + esc(e.title) + '</h3><span class="st' + ((e.statusOn !== undefined ? e.statusOn : e.available) ? ' on' : '') + '">' + esc(e.status) + '</span>' + gift + '</div>' +
-          '<p>' + esc(e.desc) + '</p><span class="pr">' + esc(e.price) + '<small>' + esc(e.priceNote) + '</small></span>' + act + '</div>';
+          '<p>' + esc(e.desc) + '</p><span class="pr">' + esc(e.price) + '<small>' + esc(e.priceNote) + '</small></span>' + act + (Array.isArray(e.more) && e.more.length ? '<span class="more" style="font:14px var(--ui);color:var(--mute);text-align:center">Also on ' + e.more.map(function (m) { var u = safeLink(m.link); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener" style="color:var(--sun);font-weight:600">' + esc(m.label) + '</a>' : ''; }).filter(Boolean).join(' · ') + '</span>' : '') + '</div>';
       }).join('');
     }
     var hero = document.querySelector('.hero');
