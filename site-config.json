@@ -2,14 +2,16 @@
   "version": 1,
   "theme": "auto",
   "decorations": true,
-  "banners": {},
+  "banners": {
+    "christmas": "The audiobook and paperback make a great Christmas gift."
+  },
   "hero": {
     "dedication": "For those who lived a thousand futures\nwith someone who was never truly theirs.",
-    "lede": "This book explores an under-examined form of intimacy known as an almost-relationship, and gives a name, an explanation, and a psychological framework to an experience that many people have struggled to understand. It serves as a compassionate guide that recognizes how a love that never quite began can still end and break your heart, and provides the means to begin healing.",
-    "button": "Get the Kindle edition, $7.16",
-    "buttonLink": "https://www.amazon.ca/dp/B0HM5NNB43"
+    "lede": "This groundbreaking, well-researched book explores an under-examined form of intimacy known as an almost-relationship, and gives a name, an explanation, and a psychological framework to an experience that many people have struggled to understand. It serves as a compassionate guide that recognizes how a love that never quite began can still end and break your heart, and provides the means to begin healing.",
+    "button": "Get the book",
+    "buttonLink": "#editions"
   },
-  "editionsIntro": "Read it on Kindle or listen to the audiobook today. The paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
+  "editionsIntro": "Listen to the audiobook or read it on Kindle today. The paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
   "editions": [
     {
       "id": "kindle",
@@ -33,7 +35,7 @@
       "priceNote": "CAD on Amazon",
       "button": "Buy on Amazon",
       "link": "",
-      "gift": true
+      "gift": false
     },
     {
       "id": "audiobook",
@@ -45,7 +47,7 @@
       "priceNote": "CAD on Spotify",
       "button": "Listen on Spotify",
       "link": "https://open.spotify.com/show/6W2Us4LztmTm8kdF1w07pQ",
-      "gift": true,
+      "gift": false,
       "statusOn": true,
       "more": [
         {
