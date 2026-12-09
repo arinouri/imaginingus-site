@@ -212,6 +212,13 @@ a.store:hover{border-color:var(--sun)}
 .store.soon{border-style:dashed;color:var(--mute);background:transparent}
 .store.soon:first-child{background:transparent;color:var(--mute);border-color:var(--line)}
 @media(max-width:640px){.fmt.has-stores .stores{grid-column:1/-1}}
+.stores{flex-direction:row;flex-wrap:wrap}
+.store{flex:1 1 calc(50% - 6px);min-width:0}
+.store:first-child{flex-basis:100%}
+.store:not(:first-child) b{display:none}
+.store span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.store.soon:first-child b{color:var(--mute)}
+.proof{margin-bottom:20px}
 </style>
 </head>
 <body>
