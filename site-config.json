@@ -11,48 +11,88 @@
     "button": "Get the book",
     "buttonLink": "#editions"
   },
-  "editionsIntro": "Listen to the audiobook or read it on Kindle today. The paperback is on the way, and the Read-Along Edition, with narration on every page, arrives in January.",
+  "editionsIntro": "Listen today on Spotify, Kobo and more, or free through your library. The eBook is on Kindle now, and the paperback is on the way.",
   "editions": [
-    {
-      "id": "kindle",
-      "title": "Kindle eBook",
-      "status": "Available now",
-      "available": true,
-      "desc": "Available now on any Kindle device or the free Kindle app, with all 14 diagrams.",
-      "price": "$7.16",
-      "priceNote": "CAD",
-      "button": "Buy on Amazon",
-      "link": "https://www.amazon.ca/dp/B0HM5NNB43",
-      "gift": false
-    },
-    {
-      "id": "paperback",
-      "title": "Paperback",
-      "status": "Coming soon",
-      "available": false,
-      "desc": "86 pages, 6 × 9 inches, on cream paper with a glossy cover.",
-      "price": "$13.99",
-      "priceNote": "CAD on Amazon",
-      "button": "Buy on Amazon",
-      "link": "",
-      "gift": false
-    },
     {
       "id": "audiobook",
       "title": "Audiobook",
       "status": "Available now",
       "available": true,
-      "desc": "The full book in about an hour, for a car ride, a walk or a quiet evening. Also rolling out to Barnes & Noble, Everand and more, and to libraries through Libby and hoopla.",
+      "desc": "The full book in about an hour, for a drive, a walk or a quiet evening. Free through your library on Libby.",
       "price": "$7.99",
       "priceNote": "CAD on Spotify",
       "button": "Listen on Spotify",
       "link": "https://open.spotify.com/show/6W2Us4LztmTm8kdF1w07pQ",
       "gift": false,
       "statusOn": true,
-      "more": [
+      "stores": [
+        {
+          "label": "Spotify",
+          "price": "C$7.99",
+          "link": "https://open.spotify.com/show/6W2Us4LztmTm8kdF1w07pQ"
+        },
         {
           "label": "Kobo",
+          "price": "",
           "link": "https://www.kobo.com/ca/en/audiobook/imagining-us"
+        },
+        {
+          "label": "Everand",
+          "price": "",
+          "link": "https://www.everand.com/audiobook/1102661653/Imagining-Us-An-Examination-of-Almost-Relationships"
+        },
+        {
+          "label": "Chirp",
+          "price": "US$6.99",
+          "link": "https://www.chirpbooks.com/audiobooks/imagining-us-by-jalen-vale"
+        },
+        {
+          "label": "Libby (library)",
+          "price": "Free",
+          "link": "https://www.overdrive.com/media/13949124/imagining-us"
+        }
+      ]
+    },
+    {
+      "id": "kindle",
+      "title": "eBook",
+      "status": "Available now",
+      "available": true,
+      "desc": "On any Kindle or the free Kindle app, with all 14 diagrams.",
+      "price": "$7.16",
+      "priceNote": "CAD",
+      "button": "Buy on Amazon",
+      "link": "https://www.amazon.ca/dp/B0HM5NNB43",
+      "gift": false,
+      "stores": [
+        {
+          "label": "Amazon.ca",
+          "price": "C$7.16",
+          "link": "https://www.amazon.ca/dp/B0HM5NNB43"
+        },
+        {
+          "label": "Amazon.com",
+          "price": "US$4.99",
+          "link": "https://www.amazon.com/dp/B0HM5NNB43"
+        }
+      ]
+    },
+    {
+      "id": "paperback",
+      "title": "Paperback",
+      "status": "Coming soon",
+      "available": false,
+      "desc": "6 × 9 inches on cream paper, with a glossy cover.",
+      "price": "$13.99",
+      "priceNote": "CAD on Amazon",
+      "button": "Buy on Amazon",
+      "link": "",
+      "gift": false,
+      "stores": [
+        {
+          "label": "Amazon",
+          "price": "Coming soon",
+          "link": ""
         }
       ]
     },
@@ -68,7 +108,14 @@
       "link": "#sample",
       "gift": false,
       "ghost": true,
-      "statusOn": false
+      "statusOn": false,
+      "stores": [
+        {
+          "label": "Try the sample",
+          "price": "Free",
+          "link": "#sample"
+        }
+      ]
     }
   ]
 }
