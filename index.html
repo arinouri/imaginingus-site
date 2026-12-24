@@ -219,6 +219,13 @@ a.store:hover{border-color:var(--sun)}
 .store span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .store.soon:first-child b{color:var(--mute)}
 .proof{margin-bottom:20px}
+/* store logo tiles */
+.stores{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
+.store,.store:first-child{flex:none!important;justify-content:flex-start!important;gap:10px;padding:9px 12px!important;background:var(--bg)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:12px!important;box-shadow:0 1px 6px rgba(0,0,0,.07)}
+.store b{display:none!important}
+.store img.logo{width:26px;height:26px;border-radius:6px;flex:0 0 26px;object-fit:contain}
+a.store::after{content:"\203A";margin-left:auto;font-size:20px;color:var(--mute);line-height:1}
+a.store:hover{border-color:var(--sun)!important}
 </style>
 </head>
 <body>
@@ -503,6 +510,22 @@ render();
     for(let i=0;i<N;i++){const c=cards[i],d=Math.abs(diff(i*step,cur)),vis=d<80;c.style.visibility=vis?'visible':'hidden';if(vis)c.style.opacity=(1-Math.pow(d/80,2)*.85).toFixed(3)}}
   requestAnimationFrame(frame);
 }
+</script>
+<script>
+/* Store logos: each store button gets that store's own icon */
+(function(){
+  var D={"spotify":"spotify.com","kobo":"kobo.com","everand":"everand.com","chirp":"chirpbooks.com","libby":"libbyapp.com","amazon.ca":"amazon.ca","amazon.com":"amazon.com","amazon":"amazon.ca"};
+  function add(){
+    document.querySelectorAll(".store").forEach(function(a){
+      if(a.querySelector("img.logo"))return;
+      var s=a.querySelector("span"); var n=(s?s.textContent:"").trim().toLowerCase(); var d=D[n]; if(!d)return;
+      var i=new Image(); i.className="logo"; i.alt=""; i.loading="lazy";
+      i.src="https://www.google.com/s2/favicons?domain="+d+"&sz=64";
+      i.onerror=function(){i.remove()}; a.insertBefore(i,a.firstChild);
+    });
+  }
+  add(); new MutationObserver(add).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>
