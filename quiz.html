@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Are you in an almost-relationship? · Imagining Us</title>
-<meta name="description" content="A two-minute quiz from Imagining Us: An Examination of Almost-Relationships. Eight questions to help you see whether you're in an almost-relationship.">
-<meta property="og:title" content="Are you in an almost-relationship?">
-<meta property="og:description" content="Eight questions, two minutes. A reflection quiz from Imagining Us by Jalen Vale.">
+<title>What are we? The Imagining Us relationship quiz</title>
+<meta name="description" content="A three-minute quiz built on the Imagining Us framework. Find out what kind of connection you're in, see your relationship map, and learn what's really happening between you.">
+<meta property="og:title" content="What are we? Take the Imagining Us quiz">
+<meta property="og:description" content="Fourteen questions, three minutes. See your relationship map across reality, interpretation, hope, fantasy, attachment and mutuality.">
 <meta property="og:url" content="https://imaginingus.ca/quiz.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,125 +14,385 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0d1624);--ink:light-dark(#16212f,#e8edf5);--mute:light-dark(#566275,#a6b2c4);
 --lake:light-dark(#1b3354,#c9d8ee);--sun:light-dark(#c95f37,#f2a079);--sunbg:#e0784f;
---line:light-dark(#e3e7ee,#24324a);--card:light-dark(#f6f8fb,#132036);
+--line:light-dark(#e3e7ee,#24324a);--card:light-dark(#f6f8fb,#132036);--gold:light-dark(#9a6a1e,#f2c879);
 --display:"Cormorant Garamond",Georgia,serif;--body:"Source Serif 4",Georgia,serif;--ui:"Figtree",system-ui,sans-serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body)}
 a{color:var(--sun)}
 :focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:4px}
 header{border-bottom:1px solid var(--line)}
-.bar{max-width:760px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.bar{max-width:820px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
 .mark{font-family:var(--display);font-weight:600;font-size:22px;color:var(--lake);text-decoration:none}
 .back{font:500 15px var(--ui);color:var(--ink);opacity:.8;text-decoration:none}
-main{max-width:760px;margin:0 auto;padding:44px 20px 70px}
-.kicker{font:600 14px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--sun);margin:0 0 10px}
-h1{font-family:var(--display);font-weight:500;font-size:clamp(40px,6vw,60px);line-height:1.02;margin:0 0 14px;color:var(--lake);text-wrap:balance}
-.intro{color:var(--mute);margin:0 0 30px;max-width:60ch}
+main{max-width:820px;margin:0 auto;padding:40px 20px 70px}
+.kicker{font:600 13px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--sun);margin:0 0 10px}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(40px,6vw,62px);line-height:1.02;margin:0 0 14px;color:var(--lake);text-wrap:balance}
+h2{font-family:var(--display);font-weight:500;color:var(--lake);margin:0 0 10px;line-height:1.1}
+h3{font:700 15px var(--ui);margin:0 0 6px;color:var(--ink)}
+.intro{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.dims{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 30px;padding:0;list-style:none}
+.dims li{font:600 13px var(--ui);padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:var(--mute)}
 .progress{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:0 0 8px}
 .progress span{display:block;height:100%;width:0;background:var(--sunbg);transition:width .3s}
-.count{font:500 14px var(--ui);color:var(--mute);margin:0 0 18px}
+.count{font:500 14px var(--ui);color:var(--mute);margin:0 0 16px;display:flex;justify-content:space-between}
 .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
-.q h2{font-family:var(--display);font-weight:500;font-size:clamp(25px,3.4vw,32px);line-height:1.2;margin:0 0 20px;color:var(--ink)}
-.opts{display:grid;gap:10px}
-.opt{font:500 16px var(--ui);text-align:left;padding:14px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.q .tag{font:600 12px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--sun);margin:0 0 8px}
+.q h2{font-size:clamp(25px,3.4vw,32px);line-height:1.2;margin:0 0 20px;color:var(--ink)}
+.opts{display:grid;gap:9px}
+.opt{font:500 16px var(--ui);text-align:left;padding:13px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .opt:hover{border-color:var(--sun)}
-.nav{display:flex;justify-content:space-between;margin-top:16px}
-.link{font:500 15px var(--ui);background:none;border:none;color:var(--mute);cursor:pointer;padding:6px 0}
-.result h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,4.6vw,46px);line-height:1.08;margin:0 0 14px;color:var(--lake)}
-.score{font:600 15px var(--ui);color:var(--sun);margin:0 0 8px}
-.result p{max-width:62ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
+.opt.sel{border-color:var(--sun);background:color-mix(in srgb,var(--sunbg) 12%,var(--bg))}
+.link{font:500 15px var(--ui);background:none;border:none;color:var(--mute);cursor:pointer;padding:12px 0 0}
+/* results */
+.hero{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:center;margin:0 0 28px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.type{font-size:clamp(38px,5.6vw,56px);margin:4px 0 6px}
+.tagline{font-family:var(--display);font-style:italic;font-size:22px;color:var(--mute);margin:0 0 14px}
+.radar text{font:600 11.5px var(--ui);fill:var(--mute)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px;margin:0 0 18px}
+.scores{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px 22px}
+.score .row{display:flex;justify-content:space-between;font:600 14px var(--ui)}
+.meter{height:7px;background:var(--line);border-radius:99px;margin:6px 0 6px;overflow:hidden}
+.meter span{display:block;height:100%;background:var(--sunbg);border-radius:99px}
+.score p{margin:0;font-size:14.5px;line-height:1.5;color:var(--mute)}
+.stages{display:flex;gap:4px;margin:14px 0 8px;flex-wrap:wrap}
+.stage{flex:1 1 90px;text-align:center;font:600 12px var(--ui);padding:9px 4px;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+.stage.on{background:color-mix(in srgb,var(--sunbg) 22%,var(--bg));border-color:var(--sun);color:var(--ink)}
+.stage.here{background:var(--sunbg);border-color:var(--sunbg);color:#fff}
+.small{font-size:14.5px;color:var(--mute);margin:6px 0 0}
+.gap3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+@media(max-width:600px){.gap3{grid-template-columns:1fr}}
+.gap3 div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px;line-height:1.5}
+.gap3 b{display:block;font:700 13px var(--ui);color:var(--sun);margin-bottom:4px}
+.ladder{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 4px}
+.ladder span{font:600 13px var(--ui);padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.ladder span.on{border-color:var(--lake);background:var(--lake);color:var(--bg)}
+.locked{position:relative;overflow:hidden}
+.locked .blur{filter:blur(6px);user-select:none;pointer-events:none;opacity:.75}
+.locked .gate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--card) 85%,transparent) 30%)}
+.gate h3{font:700 17px var(--ui);margin:0 0 6px}
+.gate p{margin:0 0 14px;font-size:15px;color:var(--mute);max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 4px}
 .btn{font:600 16px var(--ui);min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;border:1.5px solid transparent;cursor:pointer}
 .btn.primary{background:var(--lake);color:var(--bg)}
+.btn.sun{background:var(--sunbg);color:#fff}
 .btn.ghost{background:none;border-color:var(--line);color:var(--ink)}
-.note{font:400 14px/1.5 var(--ui);color:var(--mute);margin-top:34px;border-top:1px solid var(--line);padding-top:16px}
+.offer{border:2px dashed var(--sun);border-radius:14px;padding:20px 22px;margin:0 0 18px;background:color-mix(in srgb,var(--sunbg) 7%,var(--bg))}
+.code{font:700 22px var(--ui);letter-spacing:.08em;color:var(--sun);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 14px;display:inline-block;margin:4px 10px 4px 0}
+.ads{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 18px}
+@media(max-width:640px){.ads{grid-template-columns:1fr}}
+.ad{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--card)}
+.ad .lbl{font:700 11px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.ad h3{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.15;margin:0 0 6px;color:var(--lake)}
+.ad p{font-size:15px;margin:0 0 8px;color:var(--mute)}
+.note{font:400 14px/1.5 var(--ui);color:var(--mute);margin-top:30px;border-top:1px solid var(--line);padding-top:16px}
+dialog{border:1px solid var(--line);border-radius:16px;padding:26px 24px;max-width:440px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(5,10,20,.55)}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header><div class="bar"><a class="mark" href="/">Imagining Us</a><a class="back" href="/">&larr; Back to the book</a></div></header>
 <main>
-  <p class="kicker">Two-minute quiz</p>
-  <h1>Are you in an almost-relationship?</h1>
-  <p class="intro">An almost-relationship is a connection that feels romantic and meaningful but never becomes an actual relationship. Answer eight questions about one person you have in mind. Nothing you choose is saved or sent anywhere.</p>
+<section id="start">
+  <p class="kicker">Three-minute quiz</p>
+  <h1>What are we?</h1>
+  <p class="intro">Think of one person you have a connection with that you can't quite name. This quiz uses the Imagining Us framework to map that connection across six dimensions and show you what kind of relationship you may be in. Nothing you answer is saved or sent anywhere.</p>
+  <ul class="dims" aria-label="The six dimensions"><li>Reality</li><li>Interpretation</li><li>Hope</li><li>Fantasy</li><li>Attachment</li><li>Mutuality</li></ul>
+  <button class="btn primary" id="go" type="button">Start the quiz</button>
+</section>
 
-  <section id="quiz" aria-live="polite">
-    <div class="progress" aria-hidden="true"><span id="bar"></span></div>
-    <p class="count" id="count"></p>
-    <div class="q">
-      <h2 id="question"></h2>
-      <div class="opts" id="opts"></div>
-    </div>
-    <div class="nav"><button class="link" id="prev" type="button">&larr; Previous question</button></div>
-  </section>
+<section id="quiz" hidden aria-live="polite">
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+  <p class="count"><span id="count"></span><span id="dimname"></span></p>
+  <div class="q">
+    <p class="tag" id="qtag"></p>
+    <h2 id="question"></h2>
+    <div class="opts" id="opts"></div>
+  </div>
+  <button class="link" id="prev" type="button">&larr; Previous question</button>
+</section>
 
-  <section id="result" class="result" hidden aria-live="polite">
-    <p class="score" id="score"></p>
-    <h2 id="rtitle"></h2>
-    <p id="rtext"></p>
-    <p id="rbook"></p>
-    <div class="btns">
-      <a class="btn primary" href="/#editions">Get the book</a>
-      <button class="btn ghost" id="again" type="button">Take the quiz again</button>
+<section id="result" hidden>
+  <div class="hero">
+    <div>
+      <p class="kicker">Your result</p>
+      <h1 class="type" id="rtype"></h1>
+      <p class="tagline" id="rtag"></p>
+      <p id="rsum"></p>
     </div>
-    <p class="note">This quiz is for reflection only. It isn't a psychological assessment, and it can't tell you how the other person feels. If a loss like this is weighing on you, talking with someone you trust or a counsellor can help.</p>
-  </section>
+    <svg class="radar" id="radar" viewBox="-48 -4 396 308" role="img" aria-label="Relationship map"></svg>
+  </div>
+
+  <div class="panel">
+    <h2 style="font-size:28px">Your relationship map</h2>
+    <p class="small" style="margin:0 0 16px">The six dimensions of the Imagining Us framework. They overlap, and every connection has some of each.</p>
+    <div class="scores" id="scores"></div>
+  </div>
+
+  <div class="panel" id="stagepanel">
+    <h2 style="font-size:28px">Where you are on the almost-relationship path</h2>
+    <p class="small" style="margin:0">Almost-relationships tend to move through seven stages. Attachment often develops faster than clarity.</p>
+    <div class="stages" id="stages"></div>
+    <p class="small" id="stagetext"></p>
+  </div>
+
+  <div class="panel">
+    <h2 style="font-size:28px">What's really happening</h2>
+    <p id="rwhat"></p>
+    <h3 style="margin-top:14px">Try this today</h3>
+    <p id="rtry" style="margin:0"></p>
+    <div class="gap3" id="gap3" hidden>
+      <div><b>What happened</b>The facts: what was said and done.</div>
+      <div><b>What I believed it meant</b>Your interpretation of those facts.</div>
+      <div><b>What I hoped would happen</b>Your desire for where it was going.</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2 style="font-size:28px">The Mutuality Test</h2>
+    <p class="small" style="margin:0">A romantic bond becomes real when feelings move up this ladder, from something felt to something both people have established.</p>
+    <div class="ladder" id="ladder"></div>
+    <p class="small" id="laddertext"></p>
+  </div>
+
+  <div class="panel locked">
+    <div class="blur" aria-hidden="true">
+      <h2 style="font-size:28px">Your full Imagining Us report</h2>
+      <h3>1. Your Evidence-Interpretation worksheet</h3>
+      <p>Three of the moments that matter most in a connection like yours, broken into what happened, what it seemed to mean, and what you hoped. Each one comes with the question to ask yourself before you read the next message.</p>
+      <h3>2. Your Mutuality Test, step by step</h3>
+      <p>What would need to happen for your connection to move from the step you're on to the next one, and the signs that it isn't moving at all.</p>
+      <h3>3. Your seven-day reset</h3>
+      <p>Day 1: Write down what actually happened, with no interpretation. Day 2: Notice when you check for them. Day 3: Separate the person from the possibility. Days 4 to 7: Practical boundaries around your attention.</p>
+      <h3>4. Chapters for your type</h3>
+      <p>The chapters of Imagining Us that speak most directly to your result, and the order to read them in.</p>
+    </div>
+    <div class="gate">
+      <h3>Unlock your full report</h3>
+      <p>Your worksheet, your step-by-step Mutuality Test, a seven-day reset plan and the chapters matched to your type.</p>
+      <button class="btn sun" id="unlock" type="button">Unlock full report &middot; C$4.99</button>
+    </div>
+  </div>
+
+  <div class="offer">
+    <p class="kicker" style="margin:0 0 6px">Thank you for taking the quiz</p>
+    <h2 style="font-size:28px">15% off <i>Imagining Us</i></h2>
+    <p style="margin:0 0 8px">The full framework behind your result is in the book. Use this code for 15% off when you order directly from imaginingus.ca.</p>
+    <span class="code" id="code">IMAGINE15</span><button class="btn ghost" id="copy" type="button" style="min-height:40px">Copy code</button>
+    <p class="small">Direct ordering opens soon. Until then, the book is on Amazon, Spotify, Kobo and more.</p>
+    <div class="btns"><a class="btn primary" href="/#editions">Get the book</a></div>
+  </div>
+
+  <div class="ads">
+    <div class="ad">
+      <p class="lbl">Coming soon from Jalen Vale</p>
+      <h3 id="nexttitle"></h3>
+      <p id="nexttext"></p>
+      <a href="mailto:imaginingusbook@gmail.com?subject=Tell%20me%20when%20the%20next%20book%20is%20out">Tell me when it's out</a>
+    </div>
+    <div class="ad">
+      <p class="lbl">Advertise here</p>
+      <h3>Your book, in front of the right readers</h3>
+      <p>Authors and publishers: reach people who have just mapped their own relationship. Feature your book on the results for its topic.</p>
+      <a href="mailto:imaginingusbook@gmail.com?subject=Advertising%20on%20the%20Imagining%20Us%20quiz">imaginingusbook@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="btns"><button class="btn ghost" id="again" type="button">Take the quiz again</button></div>
+  <p class="note">This quiz is for reflection only. It isn't a psychological assessment, and it can't tell you how the other person feels. If a loss like this is weighing on you, talking with someone you trust or a counsellor can help.</p>
+</section>
 </main>
+
+<dialog id="paywall">
+  <h2 style="font-size:28px">Full reports are coming soon</h2>
+  <p>This is a preview of how the full report will work. Payments aren't switched on yet, so nothing will be charged.</p>
+  <p class="small">The complete framework behind your result is in <i>Imagining Us</i>, with 15% off using code IMAGINE15 when direct ordering opens.</p>
+  <div class="btns"><a class="btn primary" href="/#editions">Get the book</a><button class="btn ghost" id="closepw" type="button">Close</button></div>
+</dialog>
+
 <script>
-const QUESTIONS = [
-  "I've reread a short message from them several times, trying to work out what they really meant.",
-  "I've imagined a future with them (trips, holidays, a life together) that we've never talked about.",
-  "If someone asked \u201cwhat are you two?\u201d, I wouldn't know how to answer.",
-  "I've avoided asking where things stand because I was afraid of the answer.",
-  "Moments with them, like a long talk or an inside joke, seemed to mean more to me than to them.",
-  "I've felt hurt when they showed interest in someone else, even though we were never together.",
-  "Losing them has felt, or would feel, like a breakup, even though we never dated.",
-  "I've caught myself saying, \u201cWe weren't really together, but\u2026\u201d"
+const DIMS = {
+  R: {name:"Reality", q:"What has actually been established?",
+      hi:"A lot has been said and done openly between you.", lo:"Little has been made explicit. Much of what exists is unspoken."},
+  I: {name:"Interpretation", q:"How much are you decoding?",
+      hi:"You carry most of the work of working out what this means.", lo:"You aren't spending much energy decoding them."},
+  H: {name:"Hope", q:"What do you believe might happen?",
+      hi:"You're invested in a future you hope this becomes.", lo:"You aren't waiting for this to turn into something else."},
+  F: {name:"Fantasy", q:"What have you imagined that hasn't happened?",
+      hi:"Your imagined relationship is detailed and emotionally vivid.", lo:"You keep imagination and reality fairly separate."},
+  A: {name:"Attachment", q:"How invested are you emotionally?",
+      hi:"Your mood rises and falls with their attention.", lo:"You could step back without much disruption."},
+  M: {name:"Mutuality", q:"What has been expressed and returned?",
+      hi:"Feelings have been expressed and returned by both of you.", lo:"Romantic intention hasn't been clearly expressed or returned."}
+};
+const SCALE = [["Not at all",0],["A little",1],["Somewhat",2],["Mostly",3],["Completely",4]];
+const Q = [
+  {d:"R", t:"We've talked openly about what we are to each other."},
+  {d:"I", t:"I reread messages or replay conversations to work out what they really meant."},
+  {d:"F", t:"I've imagined milestones with them: trips, holidays, meeting family, a life together."},
+  {d:"M", t:"They've told me directly that they have romantic feelings for me."},
+  {d:"A", t:"Their attention lifts my day, and its absence brings me down."},
+  {d:"H", t:"I'm waiting for something to change between us."},
+  {d:"I", t:"A late reply or a cancelled plan can change my mood for the whole day."},
+  {d:"R", t:"They've made clear commitments to me, not just hints."},
+  {d:"F", t:"I've had whole conversations with them in my head, including them telling me how they feel."},
+  {d:"M", t:"They reach out and make plans as often as I do."},
+  {d:"H", t:"When their signals are mixed, I read them in the most hopeful way."},
+  {d:"A", t:"I'd find it very hard to pull back from them, even if I decided to."},
+  {d:"I", t:"I put more effort into understanding them than they put into understanding me."},
+  {d:"M", t:"People close to us would describe us as a couple."}
 ];
-const OPTIONS = [["Often", 2], ["Sometimes", 1], ["Rarely or never", 0]];
-const RESULTS = [
-  { max: 5, title: "Probably not an almost-relationship",
-    text: "Your answers suggest this connection is fairly clear to you, whether it's a friendship or something you both understand the same way. That clarity is worth a lot.",
-    book: "If you know someone who seems stuck between friendship and romance, Imagining Us explains what they may be going through and why it can hurt so much." },
-  { max: 10, title: "Some signs of an almost-relationship",
-    text: "Some of your answers point to uncertainty: hope, mixed signals, or a sense that the two of you may see things differently. That's common when a friendship carries romantic feelings that haven't been spoken.",
-    book: "Imagining Us offers a framework for telling relationship reality apart from hope and fantasy, so you can see this connection more clearly." },
-  { max: 16, title: "This sounds like an almost-relationship",
-    text: "Your answers describe a connection that has felt romantic and important, without ever becoming a relationship. The confusion, the imagined future and the grief you may feel are real, even without dating or a breakup.",
-    book: "Imagining Us was written for exactly this experience. It explains why an almost-relationship can hurt like a breakup, and how to begin letting go of what might have been." }
-];
+const STATUS = {t:"Where do things stand right now?", o:[
+  ["We're close and still in regular contact","close"],
+  ["It's faded or gone quiet","faded"],
+  ["It's over, or they're with someone else","over"],
+  ["We've recently become an official couple","together"]]};
 
-let i = 0; const answers = [];
+const TYPES = {
+  becoming: {name:"Becoming Us", tag:"A relationship taking shape",
+    sum:"Your connection has moved beyond almost. Feelings have been expressed and returned, and real commitments are forming. Your map leans toward reality and mutuality.",
+    what:"In the language of the book, you're climbing the Mutuality Test: what was felt has been expressed, and what was expressed is being returned. The work now is to keep building on what is said and done, rather than on what is assumed.",
+    tryit:"Talk about what you each want this to become. Clarity now protects you both from the interpretive gaps that turn connections into almost-relationships.",
+    next:["A book on turning a close friendship into a relationship","How two people cross from friendship to partnership without losing what made it special."]},
+  friends: {name:"Just Us", tag:"A meaningful friendship",
+    sum:"Your answers describe a close connection without much hope, fantasy or waiting attached. Whatever this is, it seems clear to you, and that clarity is valuable.",
+    what:"The book describes how an intimate friendship can come to resemble a partnership. Yours appears to rest on what is real rather than on what is imagined, which is what keeps a friendship steady.",
+    tryit:"Notice what this friendship gives you and say it out loud to them. Naming what a connection is keeps it from drifting into an almost.",
+    next:["A book on intimate friendships","Why some friendships feel like partnerships, and how to protect them."]},
+  waiting: {name:"The Waiting Room", tag:"Grieving something that never officially began",
+    sum:"The connection has faded or ended, but part of you is still waiting. Your map shows strong attachment with little that was ever established. This is what the book calls ambiguous loss.",
+    what:"When nobody has clearly said goodbye, you don't know whether to grieve. Waiting can interfere with grieving: one part of you mourns while another keeps watching for their return. You aren't overreacting. You're living with a door that never fully closed.",
+    tryit:"Ask yourself the book's question: what would I do with my life if I knew they were never coming back? You don't have to decide they won't. You only have to stop organizing your life around the possibility.",
+    next:["A book on ambiguous loss and the goodbye you never got","How to grieve a relationship that never officially existed, and give yourself the closure nobody else did."]},
+  imagined: {name:"The Imagined Us", tag:"A future you've already begun living",
+    sum:"Your imagination has built a vivid version of this relationship, with much less established in reality. Your map leans strongly toward fantasy and hope.",
+    what:"The book calls this the moment fantasy becomes more real than reality. The imagined relationship has no ordinary Tuesdays, no friction and no disappointments, because reality has never had the chance to test it. The fantasy isn't worthless: it shows what you long for. But it isn't evidence.",
+    tryit:"Take one moment you keep returning to and split it into three parts: what happened, what you believed it meant, and what you hoped would happen.",
+    next:["A book on fantasy, hope and the futures we imagine","Why the imagined relationship can feel more real than the actual one, and how to come back to what's true."]},
+  loop: {name:"The Mixed-Signal Loop", tag:"Caught between warm and distant",
+    sum:"You're doing most of the interpreting, and your feelings rise and fall with their attention. Your map leans toward interpretation and attachment.",
+    what:"This is interpretive asymmetry: one person becomes the main interpreter while the other stays ambiguous. Unpredictable attention, the book's slot-machine effect, makes the uncertainty itself compelling. It isn't simply overthinking. It's a structural imbalance created by the undefined bond.",
+    tryit:"For one week, notice each time you check for them or replay a message. Don't try to stop. Just count. Seeing the pattern is the first step to breaking it.",
+    next:["A book on mixed signals and the slot-machine effect","Why inconsistent attention is so hard to walk away from, and how to step off the loop."]},
+  door: {name:"The Open Door", tag:"Hoping this becomes something more",
+    sum:"Something real is between you, and you're hopeful it will grow, but romantic intention hasn't been clearly expressed or returned. Your map leans toward hope.",
+    what:"The book describes a paradox at the heart of almost-relationships: the external relationship stays uncertain while the internal one becomes more and more certain. You know where they fit in your life, but you may not know where you fit in theirs.",
+    tryit:"Ask yourself: am I hoping for this person as they actually are, or for who I believe they could become? Then consider whether it's time to ask them where things stand.",
+    next:["A book on hope, waiting and knowing when to ask","How to tell the difference between patient hope and a door you're standing in front of."]}
+};
+const STAGES = ["Ambiguity","Interpretation","Attention","Memory","Hope","Fantasy","Attachment"];
+const LADDER = ["Felt","Observed","Expressed","Reciprocated","Established"];
+
+let i = -1, status = null; const ans = [];
 const $ = id => document.getElementById(id);
+const total = Q.length + 1;
 
-function show() {
-  $("bar").style.width = (i / QUESTIONS.length * 100) + "%";
-  $("count").textContent = "Question " + (i + 1) + " of " + QUESTIONS.length;
-  $("question").textContent = QUESTIONS[i];
+function render() {
+  const step = i + 1;
+  $("bar").style.width = (step / total * 100) + "%";
+  $("count").textContent = "Question " + (step + 1) + " of " + total;
   const box = $("opts"); box.innerHTML = "";
-  OPTIONS.forEach(([label, pts]) => {
-    const b = document.createElement("button");
-    b.type = "button"; b.className = "opt"; b.textContent = label;
-    b.addEventListener("click", () => { answers[i] = pts; i++; i < QUESTIONS.length ? show() : finish(); });
-    box.appendChild(b);
+  if (i < 0) {
+    $("qtag").textContent = "Your situation"; $("dimname").textContent = "";
+    $("question").textContent = STATUS.t;
+    STATUS.o.forEach(([label, v]) => box.appendChild(opt(label, status === v, () => { status = v; i++; render(); })));
+  } else {
+    const q = Q[i];
+    $("qtag").textContent = DIMS[q.d].name; $("dimname").textContent = "";
+    $("question").textContent = q.t;
+    SCALE.forEach(([label, v]) => box.appendChild(opt(label, ans[i] === v, () => { ans[i] = v; i++; i < Q.length ? render() : finish(); })));
+  }
+  $("prev").style.visibility = i < 0 ? "hidden" : "visible";
+}
+function opt(label, sel, fn) {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "opt" + (sel ? " sel" : ""); b.textContent = label;
+  b.addEventListener("click", fn); return b;
+}
+
+function scores() {
+  const s = {};
+  Object.keys(DIMS).forEach(d => {
+    const v = Q.map((q, k) => q.d === d ? ans[k] : null).filter(x => x !== null);
+    s[d] = Math.round(v.reduce((a, b) => a + b, 0) / (v.length * 4) * 100);
   });
-  $("prev").style.visibility = i === 0 ? "hidden" : "visible";
+  return s;
+}
+function classify(s) {
+  if (s.M >= 60 && s.R >= 55 && status !== "over") return "becoming";
+  if (status === "together" && s.M >= 45) return "becoming";
+  if ((status === "faded" || status === "over") && s.A >= 45) return "waiting";
+  if (s.H < 35 && s.F < 35 && s.A < 40 && s.I < 45) return "friends";
+  if (s.F >= 55 && s.F >= s.I && s.R < 50) return "imagined";
+  if (s.I >= 55 && s.A >= 50) return "loop";
+  return "door";
+}
+function stageOf(s) {
+  if (s.A >= 60) return 6;
+  if (s.F >= 55) return 5;
+  if (s.H >= 50) return 4;
+  if (s.A >= 40) return 3;
+  if (s.I >= 55) return 2;
+  if (s.I >= 30) return 1;
+  return 0;
+}
+function ladderOf(s) {
+  if (s.M >= 75 && s.R >= 65) return 5;
+  if (s.M >= 60) return 4;
+  if (s.M >= 35 || s.R >= 50) return 3;
+  if (s.M >= 15 || s.R >= 25) return 2;
+  return 1;
+}
+
+function radar(s) {
+  const keys = ["R","I","H","F","A","M"], cx = 150, cy = 150, r = 100, n = keys.length;
+  const pt = (k, v) => { const a = -Math.PI/2 + k * 2*Math.PI/n; return [cx + Math.cos(a)*r*v, cy + Math.sin(a)*r*v]; };
+  let g = "";
+  [0.25,0.5,0.75,1].forEach(f => { g += '<polygon points="' + keys.map((_, k) => pt(k, f).join(",")).join(" ") + '" fill="none" stroke="var(--line)" stroke-width="1"/>'; });
+  keys.forEach((_, k) => { const [x, y] = pt(k, 1); g += '<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="var(--line)"/>'; });
+  const poly = keys.map((d, k) => pt(k, Math.max(0.04, s[d]/100)).join(",")).join(" ");
+  g += '<polygon points="'+poly+'" fill="var(--sunbg)" fill-opacity=".28" stroke="var(--sun)" stroke-width="2.5" stroke-linejoin="round"/>';
+  keys.forEach((d, k) => { const [x, y] = pt(k, Math.max(0.04, s[d]/100)); g += '<circle cx="'+x+'" cy="'+y+'" r="3.5" fill="var(--sun)"/>'; });
+  keys.forEach((d, k) => {
+    const [x, y] = pt(k, 1.2), anchor = Math.abs(x - cx) < 5 ? "middle" : (x > cx ? "start" : "end");
+    g += '<text x="'+x+'" y="'+(y+4)+'" text-anchor="'+anchor+'">'+DIMS[d].name+'</text>';
+  });
+  $("radar").innerHTML = g;
 }
 
 function finish() {
-  const total = answers.reduce((a, b) => a + b, 0);
-  const r = RESULTS.find(x => total <= x.max);
-  $("score").textContent = "Your score: " + total + " out of 16";
-  $("rtitle").textContent = r.title;
-  $("rtext").textContent = r.text;
-  $("rbook").textContent = r.book;
+  const s = scores(), t = TYPES[classify(s)];
+  $("rtype").textContent = t.name; $("rtag").textContent = t.tag; $("rsum").textContent = t.sum;
+  $("rwhat").textContent = t.what; $("rtry").textContent = t.tryit;
+  $("gap3").hidden = t !== TYPES.imagined && t !== TYPES.loop && t !== TYPES.door;
+  $("nexttitle").textContent = t.next[0]; $("nexttext").textContent = t.next[1];
+  radar(s);
+  $("scores").innerHTML = ["R","I","H","F","A","M"].map(d =>
+    '<div class="score"><div class="row"><span>'+DIMS[d].name+'</span><span>'+s[d]+'</span></div>' +
+    '<div class="meter"><span style="width:'+s[d]+'%"></span></div><p>'+(s[d] >= 50 ? DIMS[d].hi : DIMS[d].lo)+'</p></div>').join("");
+  const showStages = t !== TYPES.becoming && t !== TYPES.friends;
+  $("stagepanel").hidden = !showStages;
+  if (showStages) {
+    const st = stageOf(s);
+    $("stages").innerHTML = STAGES.map((n, k) => '<div class="stage'+(k < st ? " on" : "")+(k === st ? " here" : "")+'">'+(k+1)+'. '+n+'</div>').join("");
+    $("stagetext").textContent = "You appear to be at stage " + (st+1) + ", " + STAGES[st].toLowerCase() + ". The full report explains what usually comes next.";
+  }
+  const lv = ladderOf(s);
+  $("ladder").innerHTML = LADDER.map((n, k) => '<span class="'+(k < lv ? "on" : "")+'">'+n+'</span>').join("");
+  $("laddertext").textContent = "Your connection appears to have reached \u201c" + LADDER[lv-1] + "\u201d" + (lv < 5 ? ", with \u201c" + LADDER[lv] + "\u201d not yet in place." : ". Both of you have established it.");
   $("quiz").hidden = true; $("result").hidden = false;
-  $("result").scrollIntoView({ behavior: "smooth", block: "start" });
+  window.scrollTo({top: 0, behavior: "smooth"});
 }
 
-$("prev").addEventListener("click", () => { if (i > 0) { i--; show(); } });
-$("again").addEventListener("click", () => { i = 0; answers.length = 0; $("result").hidden = true; $("quiz").hidden = false; show(); });
-show();
+$("go").addEventListener("click", () => { $("start").hidden = true; $("quiz").hidden = false; render(); });
+$("prev").addEventListener("click", () => { if (i >= 0) { i--; render(); } });
+$("again").addEventListener("click", () => { i = -1; status = null; ans.length = 0; $("result").hidden = true; $("start").hidden = false; window.scrollTo({top: 0}); });
+$("unlock").addEventListener("click", () => $("paywall").showModal());
+$("closepw").addEventListener("click", () => $("paywall").close());
+$("copy").addEventListener("click", () => {
+  try { navigator.clipboard.writeText("IMAGINE15"); $("copy").textContent = "Copied"; } catch (e) { $("copy").textContent = "IMAGINE15"; }
+});
 </script>
 </body>
 </html>
