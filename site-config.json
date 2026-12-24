@@ -11,7 +11,7 @@
     "button": "Get the book",
     "buttonLink": "#editions"
   },
-  "editionsIntro": "Listen today on Spotify, Kobo and more, or free through your library. The eBook is on Kindle now, and the paperback is on the way.",
+  "editionsIntro": "Listen today on Spotify, Kobo and more, or free through your library. The eBook and paperback are on Amazon now.",
   "editions": [
     {
       "id": "audiobook",
@@ -28,7 +28,7 @@
       "stores": [
         {
           "label": "Spotify",
-          "price": "C$7.99",
+          "price": "",
           "link": "https://open.spotify.com/show/6W2Us4LztmTm8kdF1w07pQ"
         },
         {
@@ -43,12 +43,12 @@
         },
         {
           "label": "Chirp",
-          "price": "US$6.99",
+          "price": "",
           "link": "https://www.chirpbooks.com/audiobooks/imagining-us-by-jalen-vale"
         },
         {
           "label": "Libby",
-          "price": "Free",
+          "price": "",
           "link": "https://www.overdrive.com/media/13949124/imagining-us"
         }
       ]
@@ -59,7 +59,7 @@
       "status": "Available now",
       "available": true,
       "desc": "On any Kindle or the free Kindle app, with all 14 diagrams.",
-      "price": "$7.16",
+      "price": "$9.45",
       "priceNote": "CAD",
       "button": "Buy on Amazon",
       "link": "https://www.amazon.ca/dp/B0HM5NNB43",
@@ -67,12 +67,12 @@
       "stores": [
         {
           "label": "Amazon.ca",
-          "price": "C$7.16",
+          "price": "",
           "link": "https://www.amazon.ca/dp/B0HM5NNB43"
         },
         {
           "label": "Amazon.com",
-          "price": "US$4.99",
+          "price": "",
           "link": "https://www.amazon.com/dp/B0HM5NNB43"
         }
       ]
@@ -80,21 +80,27 @@
     {
       "id": "paperback",
       "title": "Paperback",
-      "status": "Coming soon",
-      "available": false,
+      "status": "Available now",
+      "available": true,
       "desc": "6 × 9 inches on cream paper, with a glossy cover.",
       "price": "$13.99",
       "priceNote": "CAD on Amazon",
       "button": "Buy on Amazon",
-      "link": "",
+      "link": "https://www.amazon.ca/dp/B0HW5GJBFJ",
       "gift": false,
       "stores": [
         {
-          "label": "Amazon",
-          "price": "Coming soon",
-          "link": ""
+          "label": "Amazon.ca",
+          "price": "",
+          "link": "https://www.amazon.ca/dp/B0HW5GJBFJ"
+        },
+        {
+          "label": "Amazon.com",
+          "price": "",
+          "link": "https://www.amazon.com/dp/B0HW5GJBFJ"
         }
-      ]
+      ],
+      "statusOn": true
     },
     {
       "id": "readalong",
